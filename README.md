@@ -1,4 +1,7 @@
 ## Hello👋 I'm Ologun Oluwapelumi
+
+## Data Analyst | Sociological Storyteller
+
 I am a Data Analyst who bring unique, context_rich perspective to every dataset. As a sociology graduate, I go beyound what data says to understand why it matters and who it affects. 
 I specialize in transforming complex data into clear, actionable insights for strategic business decision-making.
 With a focus on robust data management and compelling visualization, I help businesses move from data confusion to data confidence. 
